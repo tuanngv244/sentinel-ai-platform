@@ -1,0 +1,8 @@
+{
+  "name": "Sentinel AI Platform",
+  "description": "Enterprise Video Surveillance & AI Analytics Platform featuring human detection, face recognition, and multi-camera management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
